@@ -1,0 +1,671 @@
+{
+  "images": {
+    "chevrolet-corsa-pick-up-2003-1": {
+      "src": "/catalogo/chevrolet-corsa-pick-up-2003-1.webp",
+      "sm": "/catalogo/chevrolet-corsa-pick-up-2003-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-corsa-pick-up-2003-2": {
+      "src": "/catalogo/chevrolet-corsa-pick-up-2003-2.webp",
+      "sm": "/catalogo/chevrolet-corsa-pick-up-2003-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-corsa-pick-up-2003-3": {
+      "src": "/catalogo/chevrolet-corsa-pick-up-2003-3.webp",
+      "sm": "/catalogo/chevrolet-corsa-pick-up-2003-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-joy-2018-1": {
+      "src": "/catalogo/chevrolet-onix-joy-2018-1.webp",
+      "sm": "/catalogo/chevrolet-onix-joy-2018-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-joy-2018-2": {
+      "src": "/catalogo/chevrolet-onix-joy-2018-2.webp",
+      "sm": "/catalogo/chevrolet-onix-joy-2018-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-joy-2018-3": {
+      "src": "/catalogo/chevrolet-onix-joy-2018-3.webp",
+      "sm": "/catalogo/chevrolet-onix-joy-2018-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-lt-2015-1": {
+      "src": "/catalogo/chevrolet-onix-lt-2015-1.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2015-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "chevrolet-onix-lt-2015-2": {
+      "src": "/catalogo/chevrolet-onix-lt-2015-2.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2015-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "chevrolet-onix-lt-2015-3": {
+      "src": "/catalogo/chevrolet-onix-lt-2015-3.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2015-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "chevrolet-onix-lt-2025-1": {
+      "src": "/catalogo/chevrolet-onix-lt-2025-1.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2025-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-lt-2025-2": {
+      "src": "/catalogo/chevrolet-onix-lt-2025-2.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2025-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-onix-lt-2025-3": {
+      "src": "/catalogo/chevrolet-onix-lt-2025-3.webp",
+      "sm": "/catalogo/chevrolet-onix-lt-2025-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-s10-2009-1": {
+      "src": "/catalogo/chevrolet-s10-2009-1.webp",
+      "sm": "/catalogo/chevrolet-s10-2009-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-s10-2009-2": {
+      "src": "/catalogo/chevrolet-s10-2009-2.webp",
+      "sm": "/catalogo/chevrolet-s10-2009-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "chevrolet-s10-2009-3": {
+      "src": "/catalogo/chevrolet-s10-2009-3.webp",
+      "sm": "/catalogo/chevrolet-s10-2009-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-argo-2026-1": {
+      "src": "/catalogo/fiat-argo-2026-1.webp",
+      "sm": "/catalogo/fiat-argo-2026-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-argo-2026-2": {
+      "src": "/catalogo/fiat-argo-2026-2.webp",
+      "sm": "/catalogo/fiat-argo-2026-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-argo-2026-3": {
+      "src": "/catalogo/fiat-argo-2026-3.webp",
+      "sm": "/catalogo/fiat-argo-2026-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-argo-drive-2026-1": {
+      "src": "/catalogo/fiat-argo-drive-2026-1.webp",
+      "sm": "/catalogo/fiat-argo-drive-2026-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-argo-drive-2026-2": {
+      "src": "/catalogo/fiat-argo-drive-2026-2.webp",
+      "sm": "/catalogo/fiat-argo-drive-2026-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-argo-drive-2026-3": {
+      "src": "/catalogo/fiat-argo-drive-2026-3.webp",
+      "sm": "/catalogo/fiat-argo-drive-2026-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-cronos-drive-2024-1": {
+      "src": "/catalogo/fiat-cronos-drive-2024-1.webp",
+      "sm": "/catalogo/fiat-cronos-drive-2024-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-cronos-drive-2024-2": {
+      "src": "/catalogo/fiat-cronos-drive-2024-2.webp",
+      "sm": "/catalogo/fiat-cronos-drive-2024-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-cronos-drive-2024-3": {
+      "src": "/catalogo/fiat-cronos-drive-2024-3.webp",
+      "sm": "/catalogo/fiat-cronos-drive-2024-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-fiorino-2020-1": {
+      "src": "/catalogo/fiat-fiorino-2020-1.webp",
+      "sm": "/catalogo/fiat-fiorino-2020-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-fiorino-2020-2": {
+      "src": "/catalogo/fiat-fiorino-2020-2.webp",
+      "sm": "/catalogo/fiat-fiorino-2020-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-fiorino-2020-3": {
+      "src": "/catalogo/fiat-fiorino-2020-3.webp",
+      "sm": "/catalogo/fiat-fiorino-2020-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-idea-attractive-2013-1": {
+      "src": "/catalogo/fiat-idea-attractive-2013-1.webp",
+      "sm": "/catalogo/fiat-idea-attractive-2013-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-idea-attractive-2013-2": {
+      "src": "/catalogo/fiat-idea-attractive-2013-2.webp",
+      "sm": "/catalogo/fiat-idea-attractive-2013-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-idea-attractive-2013-3": {
+      "src": "/catalogo/fiat-idea-attractive-2013-3.webp",
+      "sm": "/catalogo/fiat-idea-attractive-2013-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "fiat-idea-elx-2007-1": {
+      "src": "/catalogo/fiat-idea-elx-2007-1.webp",
+      "sm": "/catalogo/fiat-idea-elx-2007-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-idea-elx-2007-2": {
+      "src": "/catalogo/fiat-idea-elx-2007-2.webp",
+      "sm": "/catalogo/fiat-idea-elx-2007-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-idea-elx-2007-3": {
+      "src": "/catalogo/fiat-idea-elx-2007-3.webp",
+      "sm": "/catalogo/fiat-idea-elx-2007-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-mobi-2024-1": {
+      "src": "/catalogo/fiat-mobi-2024-1.webp",
+      "sm": "/catalogo/fiat-mobi-2024-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-mobi-2024-2": {
+      "src": "/catalogo/fiat-mobi-2024-2.webp",
+      "sm": "/catalogo/fiat-mobi-2024-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-mobi-2024-3": {
+      "src": "/catalogo/fiat-mobi-2024-3.webp",
+      "sm": "/catalogo/fiat-mobi-2024-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "fiat-palio-2015-1": {
+      "src": "/catalogo/fiat-palio-2015-1.webp",
+      "sm": "/catalogo/fiat-palio-2015-1.webp",
+      "w": 581,
+      "h": 889
+    },
+    "fiat-palio-2015-2": {
+      "src": "/catalogo/fiat-palio-2015-2.webp",
+      "sm": "/catalogo/fiat-palio-2015-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-palio-2015-3": {
+      "src": "/catalogo/fiat-palio-2015-3.webp",
+      "sm": "/catalogo/fiat-palio-2015-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-palio-economy-fire-2010-1": {
+      "src": "/catalogo/fiat-palio-economy-fire-2010-1.webp",
+      "sm": "/catalogo/fiat-palio-economy-fire-2010-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-palio-economy-fire-2010-2": {
+      "src": "/catalogo/fiat-palio-economy-fire-2010-2.webp",
+      "sm": "/catalogo/fiat-palio-economy-fire-2010-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-palio-economy-fire-2010-3": {
+      "src": "/catalogo/fiat-palio-economy-fire-2010-3.webp",
+      "sm": "/catalogo/fiat-palio-economy-fire-2010-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-locker-cabine-dupla-2012-1": {
+      "src": "/catalogo/fiat-strada-locker-cabine-dupla-2012-1.webp",
+      "sm": "/catalogo/fiat-strada-locker-cabine-dupla-2012-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-locker-cabine-dupla-2012-2": {
+      "src": "/catalogo/fiat-strada-locker-cabine-dupla-2012-2.webp",
+      "sm": "/catalogo/fiat-strada-locker-cabine-dupla-2012-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-locker-cabine-dupla-2012-3": {
+      "src": "/catalogo/fiat-strada-locker-cabine-dupla-2012-3.webp",
+      "sm": "/catalogo/fiat-strada-locker-cabine-dupla-2012-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-working-hard-2020-1": {
+      "src": "/catalogo/fiat-strada-working-hard-2020-1.webp",
+      "sm": "/catalogo/fiat-strada-working-hard-2020-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-working-hard-2020-2": {
+      "src": "/catalogo/fiat-strada-working-hard-2020-2.webp",
+      "sm": "/catalogo/fiat-strada-working-hard-2020-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "fiat-strada-working-hard-2020-3": {
+      "src": "/catalogo/fiat-strada-working-hard-2020-3.webp",
+      "sm": "/catalogo/fiat-strada-working-hard-2020-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "honda-civic-lxs-2009-1": {
+      "src": "/catalogo/honda-civic-lxs-2009-1.webp",
+      "sm": "/catalogo/honda-civic-lxs-2009-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "honda-civic-lxs-2009-2": {
+      "src": "/catalogo/honda-civic-lxs-2009-2.webp",
+      "sm": "/catalogo/honda-civic-lxs-2009-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "honda-civic-lxs-2009-3": {
+      "src": "/catalogo/honda-civic-lxs-2009-3.webp",
+      "sm": "/catalogo/honda-civic-lxs-2009-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "honda-fit-2013-1": {
+      "src": "/catalogo/honda-fit-2013-1.webp",
+      "sm": "/catalogo/honda-fit-2013-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "honda-fit-2013-2": {
+      "src": "/catalogo/honda-fit-2013-2.webp",
+      "sm": "/catalogo/honda-fit-2013-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "honda-fit-2013-3": {
+      "src": "/catalogo/honda-fit-2013-3.webp",
+      "sm": "/catalogo/honda-fit-2013-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "honda-hr-v-2016-1": {
+      "src": "/catalogo/honda-hr-v-2016-1.webp",
+      "sm": "/catalogo/honda-hr-v-2016-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "honda-hr-v-2016-2": {
+      "src": "/catalogo/honda-hr-v-2016-2.webp",
+      "sm": "/catalogo/honda-hr-v-2016-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "honda-hr-v-2016-3": {
+      "src": "/catalogo/honda-hr-v-2016-3.webp",
+      "sm": "/catalogo/honda-hr-v-2016-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "hyundai-hb20-sedan-2014-1": {
+      "src": "/catalogo/hyundai-hb20-sedan-2014-1.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2014-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "hyundai-hb20-sedan-2014-2": {
+      "src": "/catalogo/hyundai-hb20-sedan-2014-2.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2014-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "hyundai-hb20-sedan-2014-3": {
+      "src": "/catalogo/hyundai-hb20-sedan-2014-3.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2014-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "hyundai-hb20-sedan-2019-1": {
+      "src": "/catalogo/hyundai-hb20-sedan-2019-1.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2019-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "hyundai-hb20-sedan-2019-2": {
+      "src": "/catalogo/hyundai-hb20-sedan-2019-2.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2019-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "hyundai-hb20-sedan-2019-3": {
+      "src": "/catalogo/hyundai-hb20-sedan-2019-3.webp",
+      "sm": "/catalogo/hyundai-hb20-sedan-2019-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "hyundai-i30-2012-1": {
+      "src": "/catalogo/hyundai-i30-2012-1.webp",
+      "sm": "/catalogo/hyundai-i30-2012-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "hyundai-i30-2012-2": {
+      "src": "/catalogo/hyundai-i30-2012-2.webp",
+      "sm": "/catalogo/hyundai-i30-2012-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "hyundai-i30-2012-3": {
+      "src": "/catalogo/hyundai-i30-2012-3.webp",
+      "sm": "/catalogo/hyundai-i30-2012-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "hyundai-i30-automatico-2010-1": {
+      "src": "/catalogo/hyundai-i30-automatico-2010-1.webp",
+      "sm": "/catalogo/hyundai-i30-automatico-2010-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "hyundai-i30-automatico-2010-2": {
+      "src": "/catalogo/hyundai-i30-automatico-2010-2.webp",
+      "sm": "/catalogo/hyundai-i30-automatico-2010-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "hyundai-i30-automatico-2010-3": {
+      "src": "/catalogo/hyundai-i30-automatico-2010-3.webp",
+      "sm": "/catalogo/hyundai-i30-automatico-2010-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "renault-kardian-2025-1": {
+      "src": "/catalogo/renault-kardian-2025-1.webp",
+      "sm": "/catalogo/renault-kardian-2025-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "renault-kardian-2025-2": {
+      "src": "/catalogo/renault-kardian-2025-2.webp",
+      "sm": "/catalogo/renault-kardian-2025-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "renault-kardian-2025-3": {
+      "src": "/catalogo/renault-kardian-2025-3.webp",
+      "sm": "/catalogo/renault-kardian-2025-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "renault-sandero-stepway-2022-1": {
+      "src": "/catalogo/renault-sandero-stepway-2022-1.webp",
+      "sm": "/catalogo/renault-sandero-stepway-2022-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "renault-sandero-stepway-2022-2": {
+      "src": "/catalogo/renault-sandero-stepway-2022-2.webp",
+      "sm": "/catalogo/renault-sandero-stepway-2022-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "renault-sandero-stepway-2022-3": {
+      "src": "/catalogo/renault-sandero-stepway-2022-3.webp",
+      "sm": "/catalogo/renault-sandero-stepway-2022-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "toyota-corolla-xei-2012-1": {
+      "src": "/catalogo/toyota-corolla-xei-2012-1.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2012-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-corolla-xei-2012-2": {
+      "src": "/catalogo/toyota-corolla-xei-2012-2.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2012-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-corolla-xei-2012-3": {
+      "src": "/catalogo/toyota-corolla-xei-2012-3.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2012-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-corolla-xei-2013-1": {
+      "src": "/catalogo/toyota-corolla-xei-2013-1.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2013-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "toyota-corolla-xei-2013-2": {
+      "src": "/catalogo/toyota-corolla-xei-2013-2.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2013-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "toyota-corolla-xei-2013-3": {
+      "src": "/catalogo/toyota-corolla-xei-2013-3.webp",
+      "sm": "/catalogo/toyota-corolla-xei-2013-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "toyota-rav4-2013-1": {
+      "src": "/catalogo/toyota-rav4-2013-1.webp",
+      "sm": "/catalogo/toyota-rav4-2013-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-rav4-2013-2": {
+      "src": "/catalogo/toyota-rav4-2013-2.webp",
+      "sm": "/catalogo/toyota-rav4-2013-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-rav4-2013-3": {
+      "src": "/catalogo/toyota-rav4-2013-3.webp",
+      "sm": "/catalogo/toyota-rav4-2013-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "toyota-yaris-xls-2019-1": {
+      "src": "/catalogo/toyota-yaris-xls-2019-1.webp",
+      "sm": "/catalogo/toyota-yaris-xls-2019-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "toyota-yaris-xls-2019-2": {
+      "src": "/catalogo/toyota-yaris-xls-2019-2.webp",
+      "sm": "/catalogo/toyota-yaris-xls-2019-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "toyota-yaris-xls-2019-3": {
+      "src": "/catalogo/toyota-yaris-xls-2019-3.webp",
+      "sm": "/catalogo/toyota-yaris-xls-2019-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-crossfox-2011-1": {
+      "src": "/catalogo/volkswagen-crossfox-2011-1.webp",
+      "sm": "/catalogo/volkswagen-crossfox-2011-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-crossfox-2011-2": {
+      "src": "/catalogo/volkswagen-crossfox-2011-2.webp",
+      "sm": "/catalogo/volkswagen-crossfox-2011-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-crossfox-2011-3": {
+      "src": "/catalogo/volkswagen-crossfox-2011-3.webp",
+      "sm": "/catalogo/volkswagen-crossfox-2011-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-fox-2010-1": {
+      "src": "/catalogo/volkswagen-fox-2010-1.webp",
+      "sm": "/catalogo/volkswagen-fox-2010-1.webp",
+      "w": 857,
+      "h": 667
+    },
+    "volkswagen-fox-2010-2": {
+      "src": "/catalogo/volkswagen-fox-2010-2.webp",
+      "sm": "/catalogo/volkswagen-fox-2010-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "volkswagen-fox-2010-3": {
+      "src": "/catalogo/volkswagen-fox-2010-3.webp",
+      "sm": "/catalogo/volkswagen-fox-2010-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "volkswagen-fox-plus-2009-1": {
+      "src": "/catalogo/volkswagen-fox-plus-2009-1.webp",
+      "sm": "/catalogo/volkswagen-fox-plus-2009-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-fox-plus-2009-2": {
+      "src": "/catalogo/volkswagen-fox-plus-2009-2.webp",
+      "sm": "/catalogo/volkswagen-fox-plus-2009-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-fox-plus-2009-3": {
+      "src": "/catalogo/volkswagen-fox-plus-2009-3.webp",
+      "sm": "/catalogo/volkswagen-fox-plus-2009-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-fox-trend-2012-1": {
+      "src": "/catalogo/volkswagen-fox-trend-2012-1.webp",
+      "sm": "/catalogo/volkswagen-fox-trend-2012-1.webp",
+      "w": 498,
+      "h": 889
+    },
+    "volkswagen-fox-trend-2012-2": {
+      "src": "/catalogo/volkswagen-fox-trend-2012-2.webp",
+      "sm": "/catalogo/volkswagen-fox-trend-2012-2.webp",
+      "w": 498,
+      "h": 889
+    },
+    "volkswagen-fox-trend-2012-3": {
+      "src": "/catalogo/volkswagen-fox-trend-2012-3.webp",
+      "sm": "/catalogo/volkswagen-fox-trend-2012-3.webp",
+      "w": 498,
+      "h": 889
+    },
+    "volkswagen-gol-g2-mi-1998-1": {
+      "src": "/catalogo/volkswagen-gol-g2-mi-1998-1.webp",
+      "sm": "/catalogo/volkswagen-gol-g2-mi-1998-1.webp",
+      "w": 375,
+      "h": 667
+    },
+    "volkswagen-gol-g2-mi-1998-2": {
+      "src": "/catalogo/volkswagen-gol-g2-mi-1998-2.webp",
+      "sm": "/catalogo/volkswagen-gol-g2-mi-1998-2.webp",
+      "w": 375,
+      "h": 667
+    },
+    "volkswagen-gol-g2-mi-1998-3": {
+      "src": "/catalogo/volkswagen-gol-g2-mi-1998-3.webp",
+      "sm": "/catalogo/volkswagen-gol-g2-mi-1998-3.webp",
+      "w": 375,
+      "h": 667
+    },
+    "volkswagen-saveiro-2000-1": {
+      "src": "/catalogo/volkswagen-saveiro-2000-1.webp",
+      "sm": "/catalogo/volkswagen-saveiro-2000-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-saveiro-2000-2": {
+      "src": "/catalogo/volkswagen-saveiro-2000-2.webp",
+      "sm": "/catalogo/volkswagen-saveiro-2000-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-saveiro-2000-3": {
+      "src": "/catalogo/volkswagen-saveiro-2000-3.webp",
+      "sm": "/catalogo/volkswagen-saveiro-2000-3.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-saveiro-cross-2022-1": {
+      "src": "/catalogo/volkswagen-saveiro-cross-2022-1.webp",
+      "sm": "/catalogo/volkswagen-saveiro-cross-2022-1.webp",
+      "w": 889,
+      "h": 667
+    },
+    "volkswagen-saveiro-cross-2022-2": {
+      "src": "/catalogo/volkswagen-saveiro-cross-2022-2.webp",
+      "sm": "/catalogo/volkswagen-saveiro-cross-2022-2.webp",
+      "w": 889,
+      "h": 667
+    },
+    "volkswagen-saveiro-cross-2022-3": {
+      "src": "/catalogo/volkswagen-saveiro-cross-2022-3.webp",
+      "sm": "/catalogo/volkswagen-saveiro-cross-2022-3.webp",
+      "w": 889,
+      "h": 667
+    },
+    "volkswagen-spacefox-2009-1": {
+      "src": "/catalogo/volkswagen-spacefox-2009-1.webp",
+      "sm": "/catalogo/volkswagen-spacefox-2009-1.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-spacefox-2009-2": {
+      "src": "/catalogo/volkswagen-spacefox-2009-2.webp",
+      "sm": "/catalogo/volkswagen-spacefox-2009-2.webp",
+      "w": 566,
+      "h": 756
+    },
+    "volkswagen-spacefox-2009-3": {
+      "src": "/catalogo/volkswagen-spacefox-2009-3.webp",
+      "sm": "/catalogo/volkswagen-spacefox-2009-3.webp",
+      "w": 566,
+      "h": 756
+    }
+  },
+  "videos": {}
+}

@@ -1,0 +1,23 @@
+{
+  "images": [
+    { "key": "cerato-1", "id": "1YwaAX9-0_LuZ5SdVw-1HwK7FamR4Nlxq" },
+    { "key": "cerato-2", "id": "16lC0vdeFktIkkMXWxptyFXHUtFC096mi" },
+    { "key": "cerato-3", "id": "1MlDYCMhitsfW6B7oV-KZQPxgGjx6fX0m" },
+    { "key": "cerato-4", "id": "1SWl3Pn0pxEdyATjvZIO4SDXO3krpS35R" },
+    { "key": "cerato-5", "id": "1KkliMN8I1uxCo1V_mXKzDt85HY_wmKfh" },
+    { "key": "cerato-6", "id": "1SemS_Ezh4ISTt0xXeCGBabFpOQ7wTYvA" },
+    { "key": "cerato-7", "id": "1tx8_QHdVrIQ6M4A5wPg6Gk5WcmEX7Vuu" },
+    { "key": "patio-1", "id": "1_wJiVNlcgXcxCGLa3I6y-8XjK9JNBkyq" },
+    { "key": "patio-2", "id": "1nmm73TJCUYf3pF6wLkxx6m3MXUjj_NeZ" },
+    { "key": "patio-3", "id": "11JcsDEaJLsdjyFHuJMHoprH543NwGGmg" },
+    { "key": "patio-4", "id": "1Zo-FT4n7gEtG1pctjJIycYMrHm07VAI8" },
+    { "key": "patio-5", "id": "1lT-S5QxhNwR-FBJobXZ6NgB95cLqyf0q" },
+    { "key": "patio-6", "id": "117-73cpVfakxSTItnyUg0GWGhVp3tAhN" }
+  ],
+  "videos": [
+    { "key": "reel-loja", "id": "1JeQlT94NYG6JAeCFRGOCTeQ2mM3QUQJ0", "seconds": 14 },
+    { "key": "reel-luiz", "id": "1CtkXJxg187GUTn3Xh65srfC96MQPdTSn", "seconds": 45 },
+    { "key": "reel-elcy", "id": "1CREgnUcabporcEHZHz_akiViIGi9LwGl", "seconds": 45 },
+    { "key": "reel-fit", "id": "1J1UtPAgdHVOeErtcc7hsRBGmtDZcR76Y", "seconds": 30 }
+  ]
+}
