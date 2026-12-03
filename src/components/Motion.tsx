@@ -5,11 +5,10 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 
 /** Entrada suave quando o bloco aparece na tela (uma vez só) */
 export function Reveal({ children, className = '', delay = 0, y = 22 }: { children: ReactNode; className?: string; delay?: number; y?: number }) {
-  const reduce = useReducedMotion();
   return (
     <motion.div
       className={className}
-      initial={reduce ? false : { opacity: 0, y }}
+      initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '0px 0px -12% 0px' }}
       transition={{ duration: 0.9, delay, ease: EASE }}
@@ -21,13 +20,12 @@ export function Reveal({ children, className = '', delay = 0, y = 22 }: { childr
 
 /** Grade cujos itens entram em sequência */
 export function Stagger({ children, className = '', step = 0.08 }: { children: ReactNode[]; className?: string; step?: number }) {
-  const reduce = useReducedMotion();
   return (
     <div className={className}>
       {children.map((c, i) => (
         <motion.div
           key={i}
-          initial={reduce ? false : { opacity: 0, y: 26 }}
+          initial={{ opacity: 0, y: 26 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '0px 0px -8% 0px' }}
           transition={{ duration: 0.85, delay: (i % 3) * step, ease: EASE }}

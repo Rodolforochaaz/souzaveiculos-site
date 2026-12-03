@@ -1,12 +1,11 @@
 import type { ReactNode } from 'react';
-import { motion, useReducedMotion } from 'motion/react';
+import { motion } from 'motion/react';
 import { useReady } from '../lib/ready';
 
 export function PageHead({ kicker, title, lead, children }: { kicker?: string; title: string; lead?: string; children?: ReactNode }) {
   const ready = useReady();
-  const reduce = useReducedMotion();
   const enter = (delay: number) => ({
-    initial: reduce ? false : ({ opacity: 0, y: 16 } as const),
+    initial: ({ opacity: 0, y: 16 } as const),
     animate: ready ? { opacity: 1, y: 0 } : undefined,
     transition: { duration: 0.9, delay, ease: [0.16, 1, 0.3, 1] as const },
   });
@@ -30,7 +29,7 @@ export function PageHead({ kicker, title, lead, children }: { kicker?: string; t
       </div>
       <motion.div
         className="absolute inset-x-0 bottom-0 h-px origin-center bg-gradient-to-r from-transparent via-silver/50 to-transparent"
-        initial={reduce ? false : { scaleX: 0 }}
+        initial={{ scaleX: 0 }}
         animate={ready ? { scaleX: 1 } : undefined}
         transition={{ duration: 1.4, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
       />

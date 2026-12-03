@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { Logo } from '../components/Logo';
-import { motion, useReducedMotion } from 'motion/react';
+import { motion } from 'motion/react';
 import { Marquee } from '../components/Motion';
 import { Photo } from '../components/Photo';
 import { CARS, shortName } from '../data/cars';
@@ -12,7 +12,6 @@ import { waGeneral } from '../lib/whatsapp';
 
 export default function Links() {
   const ready = useReady();
-  const reduce = useReducedMotion();
   const strip = CARS.filter(hasPhotos).slice(0, 14);
   const links = [
     { href: '/estoque', label: 'Ver estoque', sub: `${CARS.length} seminovos com preço à vista`, main: true },
@@ -40,7 +39,7 @@ export default function Links() {
             return (
               <motion.li
                 key={l.label}
-                initial={reduce ? false : { opacity: 0, y: 14 }}
+                initial={{ opacity: 0, y: 14 }}
                 animate={ready ? { opacity: 1, y: 0 } : undefined}
                 transition={{ duration: 0.7, delay: 0.9 + i * 0.08, ease: [0.16, 1, 0.3, 1] }}
               >

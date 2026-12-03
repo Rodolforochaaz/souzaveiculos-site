@@ -138,7 +138,7 @@ export default function Estoque() {
               <motion.div
                 key={c.slug}
                 layout={!reduce}
-                initial={reduce ? false : { opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 exit={reduce ? undefined : { opacity: 0, scale: 0.96 }}
                 viewport={{ once: true, margin: '0px 0px -6% 0px' }}

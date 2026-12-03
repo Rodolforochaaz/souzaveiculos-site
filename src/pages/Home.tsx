@@ -28,7 +28,6 @@ const FEATURED = ['renault-kardian-2025', 'volkswagen-saveiro-cross-2022', 'kia-
 
 /** A linha do carro da logo, gigante, se desenhando atrás do título */
 function HeroLine() {
-  const reduce = useReducedMotion();
   const ready = useReady();
   return (
     <svg
@@ -51,13 +50,13 @@ function HeroLine() {
           stroke="url(#heroline)"
           strokeWidth={s.w * 0.5}
           strokeLinecap="round"
-          initial={reduce ? false : { pathLength: 0 }}
+          initial={{ pathLength: 0 }}
           animate={ready ? { pathLength: 1 } : undefined}
           transition={{ duration: 2.2, delay: 0.15 + i * 0.3, ease: [0.16, 1, 0.3, 1] }}
         />
       ))}
       {CAR_FILL.map((d) => (
-        <motion.path key={d} d={d} fill="url(#heroline)" initial={reduce ? false : { opacity: 0 }} animate={ready ? { opacity: 0.9 } : undefined} transition={{ duration: 1.6, delay: 1.2 }} />
+        <motion.path key={d} d={d} fill="url(#heroline)" initial={{ opacity: 0 }} animate={ready ? { opacity: 0.9 } : undefined} transition={{ duration: 1.6, delay: 1.2 }} />
       ))}
     </svg>
   );
@@ -127,7 +126,6 @@ function SearchPanel() {
 }
 
 function Hero() {
-  const reduce = useReducedMotion();
   const ready = useReady();
   const on = <T,>(v: T) => (ready ? v : undefined);
   const showroom = img('cerato-1');
@@ -138,7 +136,7 @@ function Hero() {
         <div className="min-w-0">
           <motion.p
             className="text-sm uppercase tracking-[0.22em] text-mist"
-            initial={reduce ? false : { opacity: 0, y: 8 }}
+            initial={{ opacity: 0, y: 8 }}
             animate={on({ opacity: 1, y: 0 })}
             transition={{ duration: 0.9, delay: 0.2 }}
           >
@@ -149,19 +147,19 @@ function Hero() {
           </h1>
           <motion.p
             className="mt-7 max-w-xl text-lg leading-relaxed text-mist"
-            initial={reduce ? false : { opacity: 0 }}
+            initial={{ opacity: 0 }}
             animate={on({ opacity: 1 })}
             transition={{ duration: 1, delay: 0.8 }}
           >
             Seminovos com preço à vista, financiamento e o seu carro aceito na troca, com o atendimento de quem recebe famílias há quase duas décadas.
           </motion.p>
-          <motion.div className="mt-10" initial={reduce ? false : { opacity: 0, y: 12 }} animate={on({ opacity: 1, y: 0 })} transition={{ duration: 0.9, delay: 1.05 }}>
+          <motion.div className="mt-10" initial={{ opacity: 0, y: 12 }} animate={on({ opacity: 1, y: 0 })} transition={{ duration: 0.9, delay: 1.05 }}>
             <SearchPanel />
           </motion.div>
         </div>
         <motion.figure
           className="relative hidden lg:block"
-          initial={reduce ? false : { opacity: 0, clipPath: 'inset(0 0 100% 0)' }}
+          initial={{ opacity: 0, clipPath: 'inset(0 0 100% 0)' }}
           animate={on({ opacity: 1, clipPath: 'inset(0 0 0% 0)' })}
           transition={{ duration: 1.6, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
         >

@@ -1,3 +1,4 @@
+import { MotionConfig } from 'motion/react';
 import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router';
 import { Header } from './components/Header';
@@ -44,7 +45,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 
 export default function App() {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <Loader />
       <RouteEffects />
       <Routes>
@@ -62,6 +63,6 @@ export default function App() {
         <Route path="/cookies" element={<Shell><Cookies /></Shell>} />
         <Route path="*" element={<Shell><NotFound /></Shell>} />
       </Routes>
-    </>
+    </MotionConfig>
   );
 }
