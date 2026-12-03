@@ -16,6 +16,7 @@ import Contato from './pages/Contato';
 import { Privacidade, Termos, Cookies } from './pages/Legal';
 import Links from './pages/Links';
 import NotFound from './pages/NotFound';
+import { Loader } from './components/Loader';
 
 function RouteEffects() {
   const { pathname, hash } = useLocation();
@@ -44,6 +45,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
     <>
+      <Loader />
       <RouteEffects />
       <Routes>
         <Route path="/links" element={<Links />} />

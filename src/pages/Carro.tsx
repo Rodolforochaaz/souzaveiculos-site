@@ -1,3 +1,4 @@
+import { CountUp } from '../components/Motion';
 import { useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { CARS, carName, findCar, shortName } from '../data/cars';
@@ -133,7 +134,9 @@ export default function Carro() {
             </p>
             <div className="mt-8 border-y border-line py-6">
               <p className="text-xs uppercase tracking-[0.18em] text-ash">Preço à vista</p>
-              <p className="mt-1 text-[clamp(2.4rem,5vw,3.4rem)] font-light tabular">{money(car.price)}</p>
+              <p className="mt-1 text-[clamp(2.4rem,5vw,3.4rem)] font-light tabular">
+                <CountUp key={car.slug} to={car.price} duration={1.3} format={money} />
+              </p>
             </div>
             {car.notes && car.notes.length > 0 && (
               <ul className="mt-6 flex flex-wrap gap-2">

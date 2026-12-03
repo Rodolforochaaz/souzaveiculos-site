@@ -1,14 +1,16 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { motion, useReducedMotion } from 'motion/react';
-import { BODIES, BRANDS, CARS, findCar, shortName, type Body, type Car } from '../data/cars';
+import { BODIES, BRANDS, CARS, MIN_PRICE, carName, findCar, shortName, type Body, type Car } from '../data/cars';
 import { SERVICES, SITE } from '../data/site';
 import { CarCard } from '../components/CarCard';
 import { Silhouette } from '../components/Silhouette';
 import { Photo } from '../components/Photo';
 import { Reel } from '../components/Reel';
 import { CAR_FILL, CAR_STROKE } from '../components/brand-paths';
-import { img } from '../lib/media';
+import { carPhotos, hasPhotos, img } from '../lib/media';
+import { useReady } from '../lib/ready';
+import { CountUp, Marquee, Reveal, Stagger } from '../components/Motion';
 import { money } from '../lib/format';
 import { waGeneral, waVisit } from '../lib/whatsapp';
 
@@ -27,6 +29,7 @@ const FEATURED = ['renault-kardian-2025', 'volkswagen-saveiro-cross-2022', 'kia-
 /** A linha do carro da logo, gigante, se desenhando atrás do título */
 function HeroLine() {
   const reduce = useReducedMotion();
+  const ready = useReady();
   return (
     <svg
       viewBox="4 0 147 35"
@@ -49,12 +52,12 @@ function HeroLine() {
           strokeWidth={s.w * 0.5}
           strokeLinecap="round"
           initial={reduce ? false : { pathLength: 0 }}
-          animate={{ pathLength: 1 }}
+          animate={ready ? { pathLength: 1 } : undefined}
           transition={{ duration: 2.2, delay: 0.15 + i * 0.3, ease: [0.16, 1, 0.3, 1] }}
         />
       ))}
       {CAR_FILL.map((d) => (
-        <motion.path key={d} d={d} fill="url(#heroline)" initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 0.9 }} transition={{ duration: 1.6, delay: 1.2 }} />
+        <motion.path key={d} d={d} fill="url(#heroline)" initial={reduce ? false : { opacity: 0 }} animate={ready ? { opacity: 0.9 } : undefined} transition={{ duration: 1.6, delay: 1.2 }} />
       ))}
     </svg>
   );
@@ -125,6 +128,8 @@ function SearchPanel() {
 
 function Hero() {
   const reduce = useReducedMotion();
+  const ready = useReady();
+  const on = <T,>(v: T) => (ready ? v : undefined);
   const showroom = img('cerato-1');
   return (
     <section className="stage relative isolate overflow-hidden pt-16 lg:pt-28">
@@ -134,34 +139,40 @@ function Hero() {
           <motion.p
             className="text-sm uppercase tracking-[0.22em] text-mist"
             initial={reduce ? false : { opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.5 }}
+            animate={on({ opacity: 1, y: 0 })}
+            transition={{ duration: 0.9, delay: 0.2 }}
           >
             Há {SITE.years} anos em {SITE.city}
           </motion.p>
-          <h1 className="display silver-text sheen mt-5 text-[clamp(2.2rem,4.7vw,4.5rem)]">
+          <h1 className={`display silver-text mt-5 text-[clamp(2.2rem,4.7vw,4.5rem)] ${ready ? 'sheen' : ''}`}>
             Você não escolhe só um carro. Escolhe confiança.
           </h1>
           <motion.p
             className="mt-7 max-w-xl text-lg leading-relaxed text-mist"
             initial={reduce ? false : { opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 1.1 }}
+            animate={on({ opacity: 1 })}
+            transition={{ duration: 1, delay: 0.8 }}
           >
             Seminovos com preço à vista, financiamento e o seu carro aceito na troca, com o atendimento de quem recebe famílias há quase duas décadas.
           </motion.p>
-          <motion.div className="mt-10" initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 1.35 }}>
+          <motion.div className="mt-10" initial={reduce ? false : { opacity: 0, y: 12 }} animate={on({ opacity: 1, y: 0 })} transition={{ duration: 0.9, delay: 1.05 }}>
             <SearchPanel />
           </motion.div>
         </div>
         <motion.figure
           className="relative hidden lg:block"
           initial={reduce ? false : { opacity: 0, clipPath: 'inset(0 0 100% 0)' }}
-          animate={{ opacity: 1, clipPath: 'inset(0 0 0% 0)' }}
-          transition={{ duration: 1.6, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
+          animate={on({ opacity: 1, clipPath: 'inset(0 0 0% 0)' })}
+          transition={{ duration: 1.6, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
         >
           <div className="relative aspect-[3/4] overflow-hidden border border-line">
-            <Photo image={showroom} alt="Showroom da Souza Veículos em Guarulhos" priority sizes="32vw" className="h-full w-full" />
+            <div className="kenburns h-full w-full">
+              <Photo image={showroom} alt="Showroom da Souza Veículos em Guarulhos" priority sizes="32vw" className="h-full w-full" />
+            </div>
+            <span className="absolute left-4 top-4 flex items-center gap-2 bg-night/75 px-3 py-1.5 text-[11px] uppercase tracking-[0.16em] text-silver backdrop-blur">
+              <span className="pulse-dot size-1.5 rounded-full bg-white" aria-hidden="true" />
+              {CARS.length} carros no pátio
+            </span>
             <div className="absolute inset-0 bg-gradient-to-t from-night/70 via-transparent to-transparent" />
           </div>
           <figcaption className="mt-3 flex items-start justify-between gap-4 text-xs uppercase tracking-[0.16em] text-ash">
@@ -171,6 +182,91 @@ function Hero() {
             </span>
           </figcaption>
         </motion.figure>
+      </div>
+    </section>
+  );
+}
+
+
+/** Números da loja, contando quando aparecem */
+function Numbers() {
+  const items = [
+    { n: SITE.years, label: 'anos no mercado de Guarulhos' },
+    { n: CARS.length, label: 'carros no estoque agora' },
+    { n: BRANDS.length, label: 'marcas diferentes no pátio' },
+    { n: MIN_PRICE, label: 'o mais em conta, à vista', money: true },
+  ];
+  return (
+    <section className="border-t border-line bg-night" aria-label="A loja em números">
+      <div className="container-site grid grid-cols-2 lg:grid-cols-4">
+        {items.map((it, i) => (
+          <Reveal
+            key={it.label}
+            delay={i * 0.08}
+            className={`border-line py-10 lg:py-14 ${i % 2 === 0 ? 'border-r pr-4' : 'pl-5'} ${i < 2 ? 'border-b lg:border-b-0' : ''} ${i === 1 ? 'lg:border-r lg:pr-4' : ''} ${i >= 1 ? 'lg:pl-8' : ''}`}
+          >
+            <p className="display silver-text text-[clamp(2.2rem,5vw,4rem)] leading-none">
+              {it.money ? (
+                <>
+                  <span className="mr-1 text-[0.45em] align-top text-mist">R$</span>
+                  <CountUp to={it.n} format={(v) => v.toLocaleString('pt-BR')} />
+                </>
+              ) : (
+                <CountUp to={it.n} />
+              )}
+            </p>
+            <p className="mt-4 max-w-[14rem] text-sm leading-relaxed text-ash">{it.label}</p>
+          </Reveal>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/** Faixa de carros passando em loop, cada um leva para a página dele */
+function Patio() {
+  const withPhotos = CARS.filter(hasPhotos);
+  const half = Math.ceil(withPhotos.length / 2);
+  const rows = [withPhotos.slice(0, half), withPhotos.slice(half)];
+  return (
+    <section className="overflow-hidden border-t border-line py-20 lg:py-28" aria-labelledby="patio-h">
+      <Reveal className="container-site flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div>
+          <p className="flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-mist">
+            <span className="pulse-dot size-1.5 rounded-full bg-white" aria-hidden="true" /> Fotos do pátio
+          </p>
+          <h2 id="patio-h" className="display mt-4 text-[clamp(2rem,4.6vw,3.8rem)]">
+            Passe o olho no estoque
+          </h2>
+        </div>
+        <p className="max-w-md text-mist">Toque em qualquer carro para ver as fotos, o preço e simular o financiamento.</p>
+      </Reveal>
+      <div className="mt-12 space-y-4">
+        {rows.map((row, r) => (
+          <Marquee key={r} seconds={row.length * 5.5} reverse={r === 1}>
+            {row.map((c) => {
+              const [p] = carPhotos(c);
+              return (
+                <Link
+                  key={c.slug}
+                  to={`/estoque/${c.slug}`}
+                  className="group relative mr-4 block w-[15rem] shrink-0 overflow-hidden border border-line bg-coal sm:w-[18rem]"
+                >
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <Photo image={p} alt={`${carName(c)} ${c.year}`} sizes="18rem" className="h-full w-full transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.06]" />
+                  </div>
+                  <div className="flex items-end justify-between gap-3 px-4 py-3">
+                    <span className="min-w-0">
+                      <span className="block text-[11px] uppercase tracking-[0.16em] text-ash">{c.brand} · {c.year}</span>
+                      <span className="mt-0.5 block truncate">{shortName(c)}</span>
+                    </span>
+                    <span className="shrink-0 tabular text-silver">{money(c.price)}</span>
+                  </div>
+                </Link>
+              );
+            })}
+          </Marquee>
+        ))}
       </div>
     </section>
   );
@@ -186,12 +282,12 @@ function Showroom() {
   return (
     <section className="border-y border-line bg-night" aria-labelledby="showroom-h">
       <div className="container-site py-24 lg:py-32">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <Reveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <h2 id="showroom-h" className="display text-[clamp(2rem,4.6vw,3.8rem)]">
             Escolha pelo tipo
           </h2>
           <p className="max-w-md text-mist">Toque em um tipo de carroceria e veja quantos temos, a faixa de preço e os mais em conta.</p>
-        </div>
+        </Reveal>
         <div className="relative">
           <div
             className="no-scrollbar -mx-[clamp(1.1rem,4vw,2.75rem)] mt-10 flex gap-1 overflow-x-auto px-[clamp(1.1rem,4vw,2.75rem)]"
@@ -262,31 +358,41 @@ function Showroom() {
   );
 }
 
+const MotionLink = motion.create(Link);
+
 export default function Home() {
+  const reduceAll = useReducedMotion();
   const featured = FEATURED.map((s) => findCar(s)).filter((c): c is Car => Boolean(c));
   return (
     <>
       <Hero />
+      <Numbers />
 
       <section className="border-t border-line" aria-label="Serviços">
         <div className="container-site grid grid-cols-2 lg:grid-cols-4">
           {SERVICES.map((s, i) => (
-            <Link
+            <MotionLink
+              initial={reduceAll ? false : { opacity: 0, y: 18 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '0px 0px -10% 0px' }}
+              transition={{ duration: 0.8, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
               key={s.key}
               to={s.to}
               className={`group border-line py-8 pr-4 lg:py-12 lg:pr-8 ${i % 2 === 0 ? 'border-r' : 'pl-5'} ${i < 2 ? 'border-b lg:border-b-0' : ''} ${i === 1 ? 'lg:border-r' : ''} ${i === 2 ? 'lg:pl-8' : ''} ${i === 1 || i === 3 ? 'lg:pl-8' : ''}`}
             >
               <span className="display block text-[clamp(1.5rem,3vw,2.6rem)] text-silver transition-colors group-hover:text-white">{s.title}</span>
               <span className="mt-3 block max-w-[17rem] text-sm leading-relaxed text-ash">{s.text}</span>
-            </Link>
+            </MotionLink>
           ))}
         </div>
       </section>
 
+      <Patio />
+
       <Showroom />
 
       <section className="container-site py-24 lg:py-32" aria-labelledby="dest-h">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <h2 id="dest-h" className="display text-[clamp(2rem,4.6vw,3.8rem)]">
               Em destaque
@@ -296,17 +402,17 @@ export default function Home() {
           <Link to="/estoque" className="btn btn-line self-start md:self-auto">
             Ver estoque completo
           </Link>
-        </div>
-        <div className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        </Reveal>
+        <Stagger className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((c) => (
             <CarCard key={c.slug} car={c} />
           ))}
-        </div>
+        </Stagger>
       </section>
 
       <section className="border-y border-line bg-night" aria-labelledby="volta-h">
         <div className="container-site grid grid-cols-1 items-center gap-14 py-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:py-32">
-          <div>
+          <Reveal>
             <h2 id="volta-h" className="display silver-text text-[clamp(2rem,4.6vw,3.8rem)]">
               Clientes que voltam
             </h2>
@@ -317,8 +423,8 @@ export default function Home() {
             <a href={SITE.instagram} target="_blank" rel="noopener" className="btn btn-line mt-10">
               Mais histórias no Instagram
             </a>
-          </div>
-          <div className="grid grid-cols-2 gap-4 sm:gap-6">
+          </Reveal>
+          <Reveal delay={0.15} className="grid grid-cols-2 gap-4 sm:gap-6">
             <figure>
               <Reel k="reel-luiz" label="Sr. Luiz, cliente que escolheu a Souza Veículos quatro vezes" className="aspect-[9/16]" />
               <figcaption className="mt-3 text-sm text-ash">Sr. Luiz, 4 vezes cliente</figcaption>
@@ -327,14 +433,16 @@ export default function Home() {
               <Reel k="reel-elcy" label="Pastor Elcy, cliente que adquiriu quatro carros na Souza Veículos" className="aspect-[9/16]" />
               <figcaption className="mt-3 text-sm text-ash">Pastor Elcy, 4 carros</figcaption>
             </figure>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       <section aria-labelledby="visita-h">
         <div className="container-site grid grid-cols-1 items-center gap-12 py-24 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:py-32">
-          <Reel k="reel-loja" label="Showroom da Souza Veículos" sound={false} className="mx-auto aspect-[9/16] w-full max-w-sm" />
-          <div>
+          <Reveal>
+            <Reel k="reel-loja" label="Showroom da Souza Veículos" sound={false} className="mx-auto aspect-[9/16] w-full max-w-sm" />
+          </Reveal>
+          <Reveal delay={0.12}>
             <h2 id="visita-h" className="display text-[clamp(2rem,4.6vw,3.8rem)]">
               Venha ver de perto
             </h2>
@@ -357,7 +465,7 @@ export default function Home() {
                 WhatsApp {SITE.phoneDisplay}
               </a>
             </p>
-          </div>
+          </Reveal>
         </div>
       </section>
     </>

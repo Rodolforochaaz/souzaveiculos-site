@@ -1,3 +1,4 @@
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Search, X } from 'lucide-react';
@@ -21,6 +22,7 @@ const ceil = Math.ceil(MAX_PRICE / 5000) * 5000;
 
 export default function Estoque() {
   const mounted = useMounted();
+  const reduce = useReducedMotion();
   const [params] = useSearchParams();
   const [q, setQ] = useState('');
   const [brand, setBrand] = useState('');
@@ -131,15 +133,25 @@ export default function Estoque() {
 
         {list.length ? (
           <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            <AnimatePresence mode="popLayout" initial={false}>
             {list.map((c, i) => (
-              <div key={c.slug}>
+              <motion.div
+                key={c.slug}
+                layout={!reduce}
+                initial={reduce ? false : { opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                exit={reduce ? undefined : { opacity: 0, scale: 0.96 }}
+                viewport={{ once: true, margin: '0px 0px -6% 0px' }}
+                transition={{ duration: 0.7, delay: (i % 3) * 0.06, ease: [0.16, 1, 0.3, 1] }}
+              >
                 <CarCard car={c} priority={i < 3} />
                 <label className="mt-3 flex cursor-pointer items-center gap-2.5 text-sm text-ash hover:text-mist">
                   <input type="checkbox" checked={pick.includes(c.slug)} onChange={() => toggle(c.slug)} className="size-4 accent-[#dfe1e5]" />
                   Comparar
                 </label>
-              </div>
+              </motion.div>
             ))}
+            </AnimatePresence>
           </div>
         ) : (
           <div className="mt-10 border border-line bg-coal p-10 text-center">

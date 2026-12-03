@@ -16,14 +16,19 @@ export const NAV = [
 export function Header() {
   const [open, setOpen] = useState(false);
   const [solid, setSolid] = useState(false);
+  const [prog, setProg] = useState(0);
   const { pathname } = useLocation();
   useEffect(() => setOpen(false), [pathname]);
   useEffect(() => {
-    const on = () => setSolid(window.scrollY > 30);
+    const on = () => {
+      setSolid(window.scrollY > 30);
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      setProg(h > 0 ? Math.min(1, window.scrollY / h) : 0);
+    };
     on();
     window.addEventListener('scroll', on, { passive: true });
     return () => window.removeEventListener('scroll', on);
-  }, []);
+  }, [pathname]);
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     return () => {
@@ -33,6 +38,7 @@ export function Header() {
 
   return (
     <header className={`fixed inset-x-0 top-0 z-40 transition-all duration-500 ${solid || open ? 'bg-night/92 shadow-[0_1px_0_#303237] backdrop-blur-md' : 'bg-gradient-to-b from-night/85 to-transparent'}`}>
+      <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px origin-left bg-gradient-to-r from-white/0 via-white/70 to-white" style={{ transform: `scaleX(${prog})`, opacity: solid ? 1 : 0 }} />
       <div className={`hidden border-b border-line/60 transition-all duration-500 lg:block ${solid ? 'h-0 overflow-hidden border-transparent opacity-0' : 'h-9 opacity-100'}`}>
         <div className="container-site flex h-9 items-center justify-between text-[13px] text-ash">
           <a href={SITE.maps} target="_blank" rel="noopener" className="flex items-center gap-2 hover:text-white">
